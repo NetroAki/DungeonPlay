@@ -1,0 +1,39 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+maven
+
+# Files from Forge MDK
+forge*changelog.txt
+/runtimeMods/
+secret.properties
+logs
+
+# Excludes requested by user
+references/
+backup_src/
+archive/
+documentation/
+resize_*.py
+synthesize_textures.py
+generate_textures.sh
+FINAL_SUMMARY.txt

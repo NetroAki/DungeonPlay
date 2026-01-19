@@ -1,0 +1,118 @@
+{
+  "variants": {
+    "texture_state=0": {
+      "model": "dungeonplay:block/dungeon_smart_floor"
+    },
+    "texture_state=1": {
+      "model": "dungeonplay:block/minesweeper_1"
+    },
+    "texture_state=2": {
+      "model": "dungeonplay:block/minesweeper_2"
+    },
+    "texture_state=3": {
+      "model": "dungeonplay:block/minesweeper_3"
+    },
+    "texture_state=4": {
+      "model": "dungeonplay:block/minesweeper_4"
+    },
+    "texture_state=5": {
+      "model": "dungeonplay:block/minesweeper_5"
+    },
+    "texture_state=6": {
+      "model": "dungeonplay:block/minesweeper_6"
+    },
+    "texture_state=7": {
+      "model": "dungeonplay:block/minesweeper_7"
+    },
+    "texture_state=8": {
+      "model": "dungeonplay:block/minesweeper_8"
+    },
+    "texture_state=9": {
+      "model": "dungeonplay:block/minesweeper_0"
+    },
+    "texture_state=10": {
+      "model": "dungeonplay:block/minesweeper_mine"
+    },
+    "texture_state=11": {
+      "model": "dungeonplay:block/minesweeper_flag"
+    },
+    "texture_state=12": {
+      "model": "dungeonplay:block/lights_out_off"
+    },
+    "texture_state=13": {
+      "model": "dungeonplay:block/lights_out_on"
+    },
+    "texture_state=14": {
+      "model": "dungeonplay:block/tents_empty"
+    },
+    "texture_state=15": {
+      "model": "dungeonplay:block/tents_tree"
+    },
+    "texture_state=16": {
+      "model": "dungeonplay:block/tents_tent"
+    },
+    "texture_state=17": {
+      "model": "dungeonplay:block/tents_marked"
+    },
+    "texture_state=18": {
+      "model": "dungeonplay:block/simon_red_off"
+    },
+    "texture_state=19": {
+      "model": "dungeonplay:block/simon_red_on"
+    },
+    "texture_state=20": {
+      "model": "dungeonplay:block/simon_green_off"
+    },
+    "texture_state=21": {
+      "model": "dungeonplay:block/simon_green_on"
+    },
+    "texture_state=22": {
+      "model": "dungeonplay:block/simon_blue_off"
+    },
+    "texture_state=23": {
+      "model": "dungeonplay:block/simon_blue_on"
+    },
+    "texture_state=24": {
+      "model": "dungeonplay:block/simon_yellow_off"
+    },
+    "texture_state=25": {
+      "model": "dungeonplay:block/simon_yellow_on"
+    },
+    "texture_state=26": {
+      "model": "dungeonplay:block/mole_hidden"
+    },
+    "texture_state=27": {
+      "model": "dungeonplay:block/mole_up"
+    },
+    "texture_state=28": {
+      "model": "dungeonplay:block/mole_hit"
+    },
+    "texture_state=29": {
+      "model": "dungeonplay:block/cc_red"
+    },
+    "texture_state=30": {
+      "model": "dungeonplay:block/cc_blue"
+    },
+    "texture_state=31": {
+      "model": "dungeonplay:block/cc_green"
+    },
+    "texture_state=32": {
+      "model": "dungeonplay:block/cc_yellow"
+    },
+    "texture_state=33": {
+      "model": "dungeonplay:block/cc_purple"
+    },
+    "texture_state=34": {
+      "model": "dungeonplay:block/cc_orange"
+    },
+    "texture_state=35": {
+      "model": "dungeonplay:block/mastermind_black"
+    },
+    "texture_state=36": {
+      "model": "dungeonplay:block/mastermind_white"
+    },
+    "texture_state=37": {
+      "model": "dungeonplay:block/mastermind_empty"
+    }
+  }
+}

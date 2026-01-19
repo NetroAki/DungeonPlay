@@ -1,0 +1,23 @@
+# Minecraft 1.21.1 NeoForge-specific properties
+
+# Loom platform - this MUST be set for NeoForge
+loom.platform=neoforge
+
+# Mod properties
+mod_version=1.0.0
+maven_group=io.netroaki.dungeonplay
+archives_name=dungeonplay
+
+# Minecraft properties
+minecraft_version=1.21.1
+
+# Dependencies
+deps.architectury_version=13.0.5
+deps.neoforge_loader=51.0.33
+deps.fabric_loader=0.17.2
+deps.fabric_version=0.106.0+1.21.1
+
+# Optional dependencies
+applecore_version=1.21.1-1.0.0
+harvestcraft_version=1.21.1-1.0.0
+serene_seasons_version=6.0.0.0

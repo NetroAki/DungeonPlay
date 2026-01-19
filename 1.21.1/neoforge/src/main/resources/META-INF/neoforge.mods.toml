@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+issueTrackerURL="https://github.com/NetRoaki/LootGames/issues"
+
+[[mods]]
+modId="${id}"
+version="${version}"
+displayName="${name}"
+displayURL="https://github.com/NetRoaki/LootGames"
+logoFile="assets/${id}/icon.png"
+credits="NetRoaki"
+authors="NetRoaki"
+description="${description}"
+
+[[dependencies.${id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${id}]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="[51.0.33,)"
+    ordering="NONE"
+    side="BOTH"
+

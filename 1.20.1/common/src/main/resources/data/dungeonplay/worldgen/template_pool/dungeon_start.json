@@ -1,0 +1,14 @@
+{
+    "name": "dungeonplay:dungeon_start",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "minecraft:feature_pool_element",
+                "feature": "dungeonplay:dungeon_feature",
+                "projection": "rigid"
+            }
+        }
+    ]
+}

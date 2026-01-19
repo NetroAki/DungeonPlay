@@ -1,0 +1,86 @@
+Starting a Gradle Daemon, 5 stopped Daemons could not be reused, use --status for details
+Running Stonecutter 0.6.2
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:processResources NO-SOURCE
+> Task :buildSrc:classes UP-TO-DATE
+> Task :buildSrc:jar UP-TO-DATE
+
+> Configure project :1.20.1-fabric
+Architectury Loom: 1.10.431
+This version of Architectury Loom is in beta! Please report any issues you encounter: https://github.com/architectury/architectury-loom/issues
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:5:1: Unresolved reference: stonecraft
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:6:5: Unresolved reference: versions
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:7:5: Unresolved reference: modId
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:8:5: Unresolved reference: modVersion
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:9:5: Unresolved reference: modName
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:10:5: Unresolved reference: modDescription
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:11:5: Unresolved reference: license
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:13:5: Unresolved reference: loaders
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:14:9: Unresolved reference: forge
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:15:13: Unresolved reference: versions
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:17:9: Unresolved reference: fabric
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:18:13: Unresolved reference: versions
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:20:9: Unresolved reference: neoforge
+e: file:///home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts:21:13: Unresolved reference: versions
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '/home/netroaki/Documents/intellij/LootGames-master/build.gradle.kts' line: 5
+
+* What went wrong:
+Script compilation errors:
+
+  Line 05: stonecraft {
+           ^ Unresolved reference: stonecraft
+
+  Line 06:     versions = listOf("1.20.1", "1.21.1")
+               ^ Unresolved reference: versions
+
+  Line 07:     modId = "dungeonplay"
+               ^ Unresolved reference: modId
+
+  Line 08:     modVersion = "1.0.0"
+               ^ Unresolved reference: modVersion
+
+  Line 09:     modName = "DungeonPlay"
+               ^ Unresolved reference: modName
+
+  Line 10:     modDescription = "A sophisticated framework for mini-games with programmatic structure generation"
+               ^ Unresolved reference: modDescription
+
+  Line 11:     license = "MIT"
+               ^ Unresolved reference: license
+
+  Line 13:     loaders {
+               ^ Unresolved reference: loaders
+
+  Line 14:         forge {
+                   ^ Unresolved reference: forge
+
+  Line 15:             versions = listOf("1.20.1")
+                       ^ Unresolved reference: versions
+
+  Line 17:         fabric {
+                   ^ Unresolved reference: fabric
+
+  Line 18:             versions = listOf("1.20.1", "1.21.1")
+                       ^ Unresolved reference: versions
+
+  Line 20:         neoforge {
+                   ^ Unresolved reference: neoforge
+
+  Line 21:             versions = listOf("1.21.1")
+                       ^ Unresolved reference: versions
+
+14 errors
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 7s
+1 actionable task: 1 up-to-date

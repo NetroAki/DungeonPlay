@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": [
+    "NetRoaki"
+  ],
+  "contact": {
+    "homepage": "https://github.com/NetRoaki/LootGames",
+    "sources": "https://github.com/NetRoaki/LootGames"
+  },
+  "license": "MIT",
+  "icon": "assets/${id}/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.netroaki.dungeonplay.DungeonPlayFabric"
+    ],
+    "client": [
+      "io.netroaki.dungeonplay.DungeonPlayFabricClient"
+    ]
+  },
+  "mixins": [
+    "dungeonplay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  }
+}
+

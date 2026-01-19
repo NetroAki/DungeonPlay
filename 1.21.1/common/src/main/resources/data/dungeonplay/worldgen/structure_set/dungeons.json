@@ -1,0 +1,22 @@
+{
+    "structures": [
+        {
+            "structure": "dungeonplay:dungeon_mountain",
+            "weight": 20
+        },
+        {
+            "structure": "dungeonplay:dungeon_standard",
+            "weight": 5
+        },
+        {
+            "structure": "dungeonplay:dungeon_plains",
+            "weight": 1
+        }
+    ],
+    "placement": {
+        "type": "minecraft:random_spread",
+        "spacing": 20,
+        "separation": 8,
+        "salt": 165745296
+    }
+}
